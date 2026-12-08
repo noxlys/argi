@@ -96,7 +96,7 @@
 
         <!-- Adapter versions -->
         <langchain4j.version>1.22.0</langchain4j.version>
-        <google-adk.version>1.11.0</google-adk.version>
+        <google-adk.version>1.13.0</google-adk.version>
 
         <!-- Keep security patch families aligned with the published ARGI BOM. -->
         <jackson-2-bom.version>2.21.7</jackson-2-bom.version>
@@ -352,7 +352,7 @@
                 <version>${spotless.version}</version>
                 <configuration>
                     <java>
-                        <removeUnusedImports></removeUnusedImports>
+                        <removeUnusedImports/>
                     </java>
                 </configuration>
                 <executions>
@@ -412,7 +412,7 @@
                                 <requireJavaVersion>
                                     <version>${compiler.jdk.version}</version>
                                 </requireJavaVersion>
-                                <banDuplicatePomDependencyVersions></banDuplicatePomDependencyVersions>
+                                <banDuplicatePomDependencyVersions/>
                                 <requireMavenVersion>
                                     <version>[3.9.1,)</version>
                                 </requireMavenVersion>
@@ -576,7 +576,7 @@
         <profile>
             <id>release</id>
 
-            <distributionManagement></distributionManagement>
+            <distributionManagement/>
             <build>
                 <plugins>
                     <plugin>
