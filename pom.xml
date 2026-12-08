@@ -112,7 +112,7 @@
 
         <commons-exec.version>1.6.0</commons-exec.version>
         <commons-collections4.version>4.6.0</commons-collections4.version>
-        <json-schema-validator.version>3.0.1</json-schema-validator.version>
+        <json-schema-validator.version>3.0.8</json-schema-validator.version>
 
         <ojdbc-provider-oson.version>1.1.0</ojdbc-provider-oson.version>
 
@@ -352,7 +352,7 @@
                 <version>${spotless.version}</version>
                 <configuration>
                     <java>
-                        <removeUnusedImports></removeUnusedImports>
+                        <removeUnusedImports/>
                     </java>
                 </configuration>
                 <executions>
@@ -412,7 +412,7 @@
                                 <requireJavaVersion>
                                     <version>${compiler.jdk.version}</version>
                                 </requireJavaVersion>
-                                <banDuplicatePomDependencyVersions></banDuplicatePomDependencyVersions>
+                                <banDuplicatePomDependencyVersions/>
                                 <requireMavenVersion>
                                     <version>[3.9.1,)</version>
                                 </requireMavenVersion>
@@ -576,7 +576,7 @@
         <profile>
             <id>release</id>
 
-            <distributionManagement></distributionManagement>
+            <distributionManagement/>
             <build>
                 <plugins>
                     <plugin>
