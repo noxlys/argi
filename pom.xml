@@ -95,7 +95,7 @@
         <spring-boot.version>4.1.1</spring-boot.version>
 
         <!-- Adapter versions -->
-        <langchain4j.version>1.22.0</langchain4j.version>
+        <langchain4j.version>1.23.0</langchain4j.version>
         <google-adk.version>1.11.0</google-adk.version>
 
         <!-- Keep security patch families aligned with the published ARGI BOM. -->
@@ -352,7 +352,7 @@
                 <version>${spotless.version}</version>
                 <configuration>
                     <java>
-                        <removeUnusedImports></removeUnusedImports>
+                        <removeUnusedImports/>
                     </java>
                 </configuration>
                 <executions>
@@ -412,7 +412,7 @@
                                 <requireJavaVersion>
                                     <version>${compiler.jdk.version}</version>
                                 </requireJavaVersion>
-                                <banDuplicatePomDependencyVersions></banDuplicatePomDependencyVersions>
+                                <banDuplicatePomDependencyVersions/>
                                 <requireMavenVersion>
                                     <version>[3.9.1,)</version>
                                 </requireMavenVersion>
@@ -576,7 +576,7 @@
         <profile>
             <id>release</id>
 
-            <distributionManagement></distributionManagement>
+            <distributionManagement/>
             <build>
                 <plugins>
                     <plugin>
